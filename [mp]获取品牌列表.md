@@ -6,7 +6,7 @@
     * name_cn [必须] 中文名
 
 # Response:
-```jason
+```json
 {
   "code": 0,
   "message": "success",
