@@ -5,7 +5,7 @@
     * id [必须] 品牌id
 
 # Response:
-```jason
+```json
 {
   "code": 0,
   "message": "success",
