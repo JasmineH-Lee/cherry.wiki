@@ -1,6 +1,6 @@
 # Request
 * Method: **POST**
-* Url: /user/brand/map
+* Url: /user/brand/_like
 * Params:
     * user_id [必须] 用户id
     * attr_id [必须] 关联id
