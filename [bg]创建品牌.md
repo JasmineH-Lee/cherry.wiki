@@ -1,6 +1,6 @@
 # Request
 * Method: **POST**
-* Url: /user/brand/_new
+* Url: /brand/_new
 * Params:
     * title [必须] 用户id
     * name_en [必须] 品牌英文名
