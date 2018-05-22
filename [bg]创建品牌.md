@@ -4,9 +4,11 @@
 * Params:
     * title [必须] 用户id
     * name_en [必须] 关联id
-* name_en [必须] 关联id
-* name_en [必须] 关联id
-* name_en [必须] 关联id
+    * name_en [必须] 关联id
+    * name_en [必须] 关联id
+    * name_en [必须] 关联id
+    * name_en [必须] 关联id
+    * name_en [必须] 关联id
 
 # Response:
 ```json
