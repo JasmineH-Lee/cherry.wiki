@@ -18,6 +18,9 @@
     "since": "1930年代",
     "icountryd": "中国",
     "industry": "运动品牌",
+    "logo": "",
+    "bg_image": "",
+    "is_like": 2,
     "info_list": [
       {
         "mean": "品牌背景",
