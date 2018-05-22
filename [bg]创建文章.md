@@ -1,6 +1,6 @@
 # Request
 * Method: **POST**
-* Url: /user/article/_new
+* Url: /article/_new
 * Params:
     * title [必须] 用户id
     * image [非必须] 背景图
