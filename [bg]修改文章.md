@@ -1,6 +1,6 @@
 # Request
 * Method: **POST**
-* Url: /user/article/_edit
+* Url: /article/_edit
 * Params:
     * id [必须] 文章id
     * title [非必须] 标题
