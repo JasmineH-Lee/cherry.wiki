@@ -10,7 +10,8 @@
     * since [非必须] 关联id
     * country [非必须] 关联id
     * industry [非必须] 关联id
-    * image [非必须] 关联id
+    * logo [非必须] 关联id
+    * bg_image [非必须] 关联id
     * founder_bg [非必须] 关联id
     * brand_bg [非必须] 关联id
     * brand_culture [非必须] 关联id
