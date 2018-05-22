@@ -2,7 +2,7 @@
 * Method: **GET**
 * Url: /brand
 * Params:
-    * title   [非必须] 标题
+    * title [非必须] 标题
     * name_en [非必须] 英文名
     * name_cn [非必须] 中文名
     * founder [非必须] 创始人
