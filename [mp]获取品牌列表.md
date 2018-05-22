@@ -1,6 +1,6 @@
 # Request
 * Method: **GET**
-* Url: /brand
+* Url: /brand/menu
 * Params:
     * name_en [必须] 英文名
     * name_cn [必须] 中文名
